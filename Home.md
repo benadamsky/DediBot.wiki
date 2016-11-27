@@ -15,9 +15,6 @@ View my help menu
 View information on my origin as well as my creator!
 
 ##Planed Features
-###planned feature one
-
-blah blah blah
-blah blah blah
-
-###planned feature two
+- WHMCS Integration
+- Advanced bug fixes
+- Discord Minigames
