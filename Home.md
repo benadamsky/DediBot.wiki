@@ -2,9 +2,9 @@
 The official wiki page for DediFire's official Discord bot
 
 ## Commands
-###!test1
+###!website
 
-This is what test 1 does
+View DediFire's official website
 
 ###!test2
 
