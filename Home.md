@@ -1,7 +1,7 @@
-# DediBot Wiki
-The official wiki page for DediFire's official Discord bot
+#DediBot Wiki
+The official wiki page for DediFire's official Discord bot.
 
-## Commands
+##Commands
 ###!website
 View DediFire's official website
 
@@ -13,3 +13,11 @@ View my help menu
 
 ###!info
 View information on my origin as well as my creator!
+
+##Planed Features
+###planned feature one
+
+blah blah blah
+blah blah blah
+
+###planned feature two
