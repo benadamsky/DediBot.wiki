@@ -12,7 +12,7 @@ View the member count on the Discord
 View my help menu
 
 ###!info
-View information on my origin as well as my creator!
+View information on my origin as well as my creator
 
 ##Planed Features
 - WHMCS Integration
