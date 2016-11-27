@@ -5,6 +5,5 @@ The official wiki page for DediFire's official Discord bot
 ###!website
 View DediFire's official website
 
-
-###!test2
-This is what test 2 does
+###!members
+View member count on the Discord
