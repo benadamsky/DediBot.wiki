@@ -3,16 +3,16 @@ The official wiki page for DediFire's official Discord bot.
 
 ##Commands
 ###!website
-View DediFire's official website
+View DediFire's official website.
 
 ###!members
-View the member count on the Discord
+View the member count on the Discord.
 
 ###!help
-View my help menu
+View my help menu.
 
 ###!info
-View information on my origin as well as my creator
+View information on my origin as well as my creator.
 
 ##Planed Features
 - WHMCS Integration
