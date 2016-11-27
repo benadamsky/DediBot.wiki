@@ -8,5 +8,5 @@ View DediFire's official website
 ###!members
 View member count on the Discord
 
-##!help
+###!help
 View DediBot's help menu
