@@ -1,7 +1,7 @@
 #DediBot Wiki
 The official wiki page for DediFire's official Discord bot.
 
-##Update 3.0
+##Update 3.0 - Major Bug Fixes, New Features
 - Added try/catch methods to prevent possible issues when the bot DMs users. Cleaned up code.
 - Added several commands:
 - !staff - View users with the Staff role
